@@ -10,19 +10,10 @@ v1.1 (Under Development)
 
 🚧 Dashboard Module
 
----
-
-## Login Module
-
-Features:
-- Username Login
-- Password Authentication
-
----
-
 ## Dashboard Module
 
 Features:
 - Account Balance
 - Mini Statement
 - Last Login
+- RECENT TRANSACTION
